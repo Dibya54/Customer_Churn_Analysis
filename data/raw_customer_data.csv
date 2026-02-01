@@ -1,0 +1,16 @@
+customer_id,age,gender,tenure_months,monthly_charges,total_charges,contract_type,payment_method,churn
+1001,35,Male,12,70.5,846,Month-to-month,Credit Card,Yes
+1002,42,Female,36,55.3,1980,One year,Debit Card,No
+1003,29,Male,5,89.2,446,Month-to-month,UPI,Yes
+1004,51,Female,60,45.0,2700,Two year,Net Banking,No
+1005,23,Male,3,95.4,286,Month-to-month,UPI,Yes
+1006,38,Female,24,65.8,1579,One year,Credit Card,No
+1007,46,Male,48,58.2,2794,Two year,Debit Card,No
+1008,31,Female,8,82.6,661,Month-to-month,UPI,Yes
+1009,57,Male,72,49.5,3564,Two year,Net Banking,No
+1010,27,Female,6,90.1,541,Month-to-month,Credit Card,Yes
+1011,40,Male,30,62.4,1872,One year,Debit Card,No
+1012,34,Female,18,74.9,1348,One year,UPI,No
+1013,22,Male,2,99.0,198,Month-to-month,UPI,Yes
+1014,48,Female,54,52.6,2840,Two year,Credit Card,No
+1015,36,Male,15,78.3,1174,Month-to-month,Debit Card,Yes
